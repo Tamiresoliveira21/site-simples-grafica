@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar com Menu</title>
+    <link rel="stylesheet" href="style.css"> <!-- Link para o CSS externo -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+   
+
+    <nav class="nav-bar">
+
+        <nav class="navbar">
+     
+            <!-- Menu de Opções com Ícone de Três Barras -->
+            <div class="dropdown">
+                <span class="menu-icon">&#9776;</span> <!-- Ícone ☰ -->
+             
+                <img src="img/imagem.png" alt="logo" class="logo">
+                <div class="dropdown-content">
+                    <a href="#">Planfletos</a>
+                    <a href="#">Cartão de visita</a>
+                    <a href="#">Copos personalizado</a>
+                    <a href="#">Canecas personalizadas</a>
+                    <a href="#">Camisetas personalizadas</a>
+                </div>
+            </div>
+ 
+        </nav>
+
+        <nav class="cat">
+            <div class="menu-secundario">
+                <a  class= "menu-s"   href="#">Nossa localização</a>
+                <a class= "menu-s"  href="#">Fazer pedido</a>
+                <a class= "menu-s"  href="#">Entre em contato conosco</a>
+            </div>
+              
+        </nav>
+    </nav>
+    <main></main>
+        <div class="carousel-container">
+            
+
+            <div class="carousel">
+               
+                <img src="img/panfletos.png" alt="Imagem 1">
+                <img src="img/cartao.png" alt="Imagem 2">
+                <img src="img/camisas personalizadas.png" alt="Imagem 3">
+                <img src="img/copos.png" alt="Imagem 4">
+                <img src="img/formatura.png" alt="Imagem 5">
+            </div>
+            <button class="btn prev" onclick="mudarImagem(-1)">&#10094;</button>
+            <button class="btn next" onclick="mudarImagem(1)">&#10095;</button>
+        </div>
+
+
+
+        <script src="script.js"></script>
+
+<div class="btn-comp">
+        <button class="buy-button">Comprar Agora</button>
+
+    </div>
+
+
+    <div class="main-banner">
+
+<ul>
+    <li>
+        <i class="fa-solid fa-truck"></i>
+        <h3>Entregas em até 24 horas</h3>
+    
+    </li>
+</ul>
+
+
+<ul>
+    <li>
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Compra 100% segura </h3>
+    
+    </li>
+</ul>
+
+
+<ul>
+    <li>
+        <i class="fa-solid fa-dollar-sign"></i>
+        <h3>Melhor custo benefício</h3>
+    
+    </li>
+</ul>
+
+    </div>
+
+    <div class="sobre-nos">
+        <h1>Sobre Nós</h1>
+        <p>
+          A gráfica <strong>Faustino</strong> nasceu há dois anos com o propósito
+           de oferecer impressões 
+          de alta qualidade e soluções personalizadas para empresas e 
+          profissionais. Mesmo em pouco tempo, conquistamos a confiança dos
+           nossos clientes pela excelência, pontualidade e inovação.
+ Nosso compromisso é transformar ideias em impressões incríveis, com tecnologia moderna e materiais de alto padrão.
+        </p>
+    </div>
+
+
+    </main>
+    <footer>
+        <div class="footer-container">
+          <div class="footer-section">
+            <h3>Formas de Pagamento</h3>
+            <div class="payment-icons">
+                <img src="img/visa.png" alt="Visa">
+                <img src="img/logo.png" alt="Mastercard">
+                <img src="img/pix.png" alt="Pix">
+            </div>
+              <!-- Ícone do Pix pode ser adicionado com imagem -->
+          </div>
+
+          <div class="footer-section">
+            <h3>Links Úteis</h3>
+            <ul>
+              <li><a href="#">Contato</a></li>
+              <li><a href="#">Termos de Serviço</a></li>
+              <li><a href="#">Política de Privacidade</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3>Nos siga</h3>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+        <p class="footer-bottom">&copy; 2025 - Todos os direitos reservados a <strong class="cd-lab">COD LAB SISTEMAS</strong>.</p>
+      </footer>
+    </div>
+
+    
+</body>
+</html>

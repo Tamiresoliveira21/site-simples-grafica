@@ -1,0 +1,289 @@
+* {
+  padding: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+  font-family: Roboto;
+}
+
+body {
+  font-family: Roboto;
+  background-image: url("img/fundo.tres.png"); /* Caminho da imagem */
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.nav-bar {
+  font-family: Roboto;
+  display: flex;
+  align-items: center;
+  width: 0 auto;
+  height: 80px;
+  background-repeat: no-repeat;
+  background-color: black;
+  padding: 10px 30px;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 85px;
+  height: auto;
+  margin-left: 100px; /* Empurra a imagem para a direita */
+}
+
+.menu-secundario,
+.menu-s {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  padding: 4rem;
+  font-size: 20px;
+  font-family: Roboto;
+  text-align: center;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Ícone do menu (três barras) */
+.menu-icon {
+  font-size: 30px;
+  color: rgb(255, 255, 255);
+  background-color: #0b9ce0;
+  cursor: pointer;
+  padding: 0;
+  display: inline-block;
+  position: relative;
+  top: -30px; /* Sobe o ícone 10px */
+  border-radius: 10px;
+}
+
+.menu-icon:hover {
+  background-color: #555;
+  border-radius: 5px;
+}
+
+/* Estilização do conteúdo do menu- vai estilizar toda a parte que fica dentro do menu*/
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #0b9ce0;
+  min-width: 150px;
+  box-shadow: 0px 4px 8px rgba(3, 3, 3, 0.788); /* nesse caso vai ser usada para quando 
+    passamos pela a categoria e muda sua coloração */
+  z-index: 1000; /* Garante que fica acima do carrossel */
+  border-radius: 10px;
+}
+
+.dropdown-content a {
+  color: rgb(255, 250, 250);
+  font-size: 20px;
+  padding: 10px;
+  display: inline-block;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+/* Mostrar o menu quando passar o mouse */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* carrossel de imagens*/
+
+.carousel-container {
+  width: 1000px;
+  height: 950px;
+  overflow: hidden;
+  position: absolute; /* Define posição absoluta */
+  top: 50%; /* Move para 50% da altura da tela */
+  left: 50%; /* Move para 50% da largura da tela */
+  transform: translate(
+    -50%,
+    -50%
+  ); /* Ajusta para que o centro do elemento fique no meio */
+  border-radius: 10px;
+  margin-top: 300px;
+}
+.carousel {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+.carousel img {
+  min-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.btn {
+  position: absolute;
+  top: 30%; /*ajusta a altura das setas*/
+  transform: translateY(-50%);
+  background-color: rgba(255, 255, 255, 0.66);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+
+.buy-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #0b9ce0;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 12px 24px;
+  border-radius: 5px;
+  border: none;
+  margin-top: 200px;
+}
+
+.buy-button:hover {
+  background-color: rgb(10, 10, 10);
+}
+
+.main-banner {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  margin-top: 600px; /* Espaço entre o carrossel e essa seção */
+  display: flex; /* Alinha os elementos lado a lado */
+  gap: 1rem; /* Espaço entre os itens */
+}
+
+.main-banner {
+  position: relative;
+  text-align: center;
+
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  margin-top: 600px; /* Espaço entre o carrossel e essa seção */
+  display: flex; /* Alinha os elementos lado a lado */
+  justify-content: center; /* Centraliza os itens */
+  gap: 95px; /* Espaço entre os itens */
+}
+
+.main-banner ul {
+  list-style: none;
+  padding: 0;
+  margin: 0; /* Remove margens extras do <ul> */
+}
+
+.main-banner li {
+  display: flex;
+  flex-direction: column; /* Ícone em cima e texto embaixo */
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  margin: 0; /* Remove margens extras do <li> */
+}
+
+.main-banner i {
+  font-size: 40px; /* Tamanho dos ícones */
+  margin-bottom: 2px; /* Diminui a distância entre o ícone e o texto */
+}
+
+.main-banner h3 {
+  font-size: 18px; /* Ajusta o tamanho do texto */
+  margin-top: 0px; /* Remove o espaço extra */
+}
+
+.sobre-nos {
+  max-width: 800px;
+  text-align: center;
+  padding: 40px 60px;
+  margin: auto;
+  color: black;
+  background-color: white;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: #000;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 20px;
+  padding: 1px;
+  min-width: 250px;
+}
+
+.footer-section h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.payment-icons i,
+.social-icons a i {
+  font-size: 20px;
+  margin: 5px;
+  color: white;
+}
+
+.payment-icons img {
+  width: 50px; /* Ajuste o tamanho conforme necessário */
+  height: auto; /* Mantém a proporção da imagem */
+  margin: 5px; /* Espaçamento entre os ícones */
+}
+
+.social-icons a {
+  text-decoration: none;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 5px 0;
+}
+
+.footer-section ul li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #f39c12;
+}
+
+.footer-bottom {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.cd-lab {
+  color: green;
+}
